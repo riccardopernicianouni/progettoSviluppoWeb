@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unit 2 · HTML — WebDev Academy</title>
+  <meta name="description" content="HTML: the markup language of the Web. Semantic tags, page structure, forms and SEO, with a live editor." />
+  <meta name="keywords" content="HTML, markup, semantic tags, forms, SEO, page structure" />
+  <meta name="author" content="WebDev Academy" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>document.documentElement.setAttribute("data-theme", localStorage.getItem("wd_theme") || "light");</script>
+</head>
+<body>
+  <main class="container">
+    <section class="section fade-in">
+      <h1>HTML: the language of the Web</h1>
+      <p class="lead">HTML is not a programming language but a <strong>markup</strong> language: it uses tags to define the role of each element. <em>Semantic</em> elements describe the meaning of the content.</p>
+    </section>
+
+    <section class="section">
+      <h2>Basic structure</h2>
+      <pre class="code">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;!-- Metadata, links to CSS, scripts --&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;!-- Visible content --&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</pre>
+    </section>
+
+    <section class="panel">
+      <h3>✍️ Live HTML editor</h3>
+      <p class="muted">Write HTML on the left: the preview updates in real time.</p>
+      <div class="grid">
+        <div style="flex:1 1 320px">
+          <label class="hint" for="html-src">Code</label>
+          <textarea id="html-src" style="min-height:200px;font-family:var(--mono)">&lt;h2&gt;Hello Web!&lt;/h2&gt;
+&lt;p&gt;Edit this &lt;strong&gt;text&lt;/strong&gt;.&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;First&lt;/li&gt;
+  &lt;li&gt;Second&lt;/li&gt;
+&lt;/ul&gt;
+&lt;button&gt;A button&lt;/button&gt;</textarea>
+        </div>
+        <div style="flex:1 1 320px">
+          <label class="hint">Preview</label>
+          <iframe id="html-preview" title="HTML preview" style="width:100%;min-height:200px;border:1px solid var(--border);border-radius:8px;background:#fff"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h3>🏷️ Explore semantic tags</h3>
+      <p class="muted">Click a tag to highlight it in the page skeleton.</p>
+      <div class="row" id="tag-chips"></div>
+      <div class="grid" style="margin-top:1rem;align-items:stretch">
+        <div style="flex:1 1 280px">
+          <div id="layout-skeleton" class="stack" style="gap:.5rem"></div>
+        </div>
+        <div id="tag-desc" class="card" style="flex:1 1 280px">Select a tag.</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Test yourself</h2>
+      <div id="quiz"></div>
+    </section>
+  </main>
+
+  <script src="js/auth.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/unit-html.js"></script>
+</body>
+</html>

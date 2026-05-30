@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unit 1 · Introduction to the Web — WebDev Academy</title>
+  <meta name="description" content="How the Web works: Internet vs WWW, protocols, DNS, the client-server model and the request-response cycle, with interactive demos." />
+  <meta name="keywords" content="internet, web, HTTP, HTTPS, DNS, IP, client server, protocols" />
+  <meta name="author" content="WebDev Academy" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>document.documentElement.setAttribute("data-theme", localStorage.getItem("wd_theme") || "light");</script>
+</head>
+<body>
+  <main class="container">
+    <section class="section fade-in">
+      <h1>Introduction to the Web</h1>
+      <p class="lead">The Internet is the physical infrastructure; the <strong>Web</strong> is a service that runs on top of it using HTTP. Here you see how a request travels from the browser to the server and back.</p>
+    </section>
+
+    <section class="section">
+      <h2>Key concepts</h2>
+      <div class="grid">
+        <article class="card"><h3>🌐 Internet vs Web</h3><p>The Internet connects billions of devices; the World Wide Web is the set of pages reachable through a browser via HTTP/HTTPS.</p></article>
+        <article class="card"><h3>📨 Request–Response</h3><p>The client sends a request, the server processes it and replies with data and a status code (200, 404...). HTTP is <em>stateless</em>.</p></article>
+        <article class="card"><h3>🗺️ DNS and IP</h3><p>DNS translates domain names (google.com) into IP addresses. It is the "phone book" of the Internet.</p></article>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h3>🔍 Anatomy of a URL</h3>
+      <p class="muted">Type a URL and let's break it down into its parts.</p>
+      <div class="row">
+        <input id="url-input" type="text" value="https://www.example.com/blog/article?id=123#comments" style="flex:1 1 320px" />
+        <button class="btn btn-primary" id="url-btn">Break it down</button>
+      </div>
+      <div class="url-parts" id="url-out" style="margin-top:1rem"></div>
+    </section>
+
+    <section class="panel">
+      <h3>📡 Request → Response simulator</h3>
+      <p class="muted">Press "Send request" to see the path the data takes.</p>
+      <div class="row">
+        <button class="btn btn-primary" id="req-btn">Send request</button>
+        <span id="req-status" class="badge"></span>
+      </div>
+      <div class="flow" id="req-flow" style="margin-top:1rem"></div>
+    </section>
+
+    <section class="panel">
+      <h3>🧩 Explore the protocols</h3>
+      <div class="row" id="proto-btns"></div>
+      <div id="proto-desc" class="card" style="margin-top:1rem">Select a protocol to see its description.</div>
+    </section>
+
+    <section class="section">
+      <h2>Test yourself</h2>
+      <div id="quiz"></div>
+    </section>
+  </main>
+
+  <script src="js/auth.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/unit-web.js"></script>
+</body>
+</html>

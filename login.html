@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign in — WebDev Academy</title>
+  <meta name="description" content="Sign in to WebDev Academy to save your progress and access your profile." />
+  <meta name="keywords" content="login, sign in, web development" />
+  <meta name="author" content="WebDev Academy" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>document.documentElement.setAttribute("data-theme", localStorage.getItem("wd_theme") || "light");</script>
+</head>
+<body>
+  <main class="container">
+    <section class="section" style="max-width:460px;margin:2rem auto">
+      <h1>Sign in</h1>
+      <p class="muted">Simulated login: sign in with the demo credentials below.</p>
+      <div class="card" style="margin:1rem 0">
+        <p class="hint"><strong>Demo credentials</strong><br>Email: <span class="inline-code">demo@webdev.it</span><br>Password: <span class="inline-code">password123</span></p>
+      </div>
+
+      <form class="form" id="login-form" novalidate>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" value="demo@webdev.it" autocomplete="username" />
+          <span class="error-msg"></span>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" value="password123" autocomplete="current-password" />
+          <span class="error-msg"></span>
+        </div>
+        <button class="btn btn-primary btn-block" type="submit">Enter</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/auth.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WebDev Academy — Interactive guide to the course</title>
+  <meta name="description" content="Interactive study guide for the Web Development course: live demos on HTML, CSS, Flexbox, JavaScript, the DOM, events and the Fetch API." />
+  <meta name="keywords" content="web development, HTML, CSS, JavaScript, Flexbox, DOM, fetch, interactive quiz" />
+  <meta name="author" content="WebDev Academy" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>document.documentElement.setAttribute("data-theme", localStorage.getItem("wd_theme") || "light");</script>
+</head>
+<body>
+  <main class="container">
+    <section class="hero section fade-in">
+      <h1>Learn the Web, <span>by interacting</span></h1>
+      <p>An interactive guide to the Web Development course. Each unit has live demos, editable examples and a quiz to check what you have learned.</p>
+      <div class="row" style="justify-content:center">
+        <a class="btn btn-primary" href="unit-web.html">Start from Unit 1</a>
+        <a class="btn btn-outline" href="login.html" style="background:rgba(255,255,255,.15);color:#fff;border-color:rgba(255,255,255,.4)">Sign in</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Your progress</h2>
+      <p id="progress-label" class="muted">0 of 6 units completed</p>
+      <div class="progress" style="max-width:500px"><span id="progress-bar"></span></div>
+    </section>
+
+    <section class="section">
+      <h2>Course units</h2>
+      <div class="grid" id="units-grid"></div>
+    </section>
+
+    <section class="section">
+      <h2>Leave us your feedback</h2>
+      <p class="muted">A form with validation: submission is simulated and printed to the console.</p>
+      <form class="form" id="feedback-form" novalidate>
+        <div class="field">
+          <label for="fb-name">Name</label>
+          <input id="fb-name" name="name" type="text" placeholder="Your name" />
+          <span class="error-msg"></span>
+        </div>
+        <div class="field">
+          <label for="fb-email">Email</label>
+          <input id="fb-email" name="email" type="email" placeholder="name@email.com" />
+          <span class="error-msg"></span>
+        </div>
+        <div class="field">
+          <label for="fb-msg">Message</label>
+          <textarea id="fb-msg" name="message" placeholder="Write here..."></textarea>
+          <span class="error-msg"></span>
+        </div>
+        <button class="btn btn-primary" type="submit">Send feedback</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/auth.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

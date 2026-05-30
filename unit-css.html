@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unit 3·4 · CSS & Flexbox — WebDev Academy</title>
+  <meta name="description" content="CSS and layout: selectors, the box model and Flexbox. An interactive playground to see how Flexbox properties arrange elements." />
+  <meta name="keywords" content="CSS, Flexbox, box model, layout, responsive, media query, selectors" />
+  <meta name="author" content="WebDev Academy" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>document.documentElement.setAttribute("data-theme", localStorage.getItem("wd_theme") || "light");</script>
+</head>
+<body>
+  <main class="container">
+    <section class="section fade-in">
+      <h1>CSS & Flexbox</h1>
+      <p class="lead">CSS separates content from presentation. With <strong>Flexbox</strong> you arrange elements along a main axis and a cross axis. Try changing the properties and watch the result live.</p>
+    </section>
+
+    <section class="panel">
+      <h3>🧭 Flexbox Playground</h3>
+      <p class="muted">Change the dropdowns: the container and the generated CSS update in real time.</p>
+      <div class="controls">
+        <div class="control">
+          <label for="fd">flex-direction</label>
+          <select id="fd"><option>row</option><option>row-reverse</option><option>column</option><option>column-reverse</option></select>
+        </div>
+        <div class="control">
+          <label for="jc">justify-content</label>
+          <select id="jc"><option>flex-start</option><option>flex-end</option><option>center</option><option>space-between</option><option>space-around</option><option>space-evenly</option></select>
+        </div>
+        <div class="control">
+          <label for="ai">align-items</label>
+          <select id="ai"><option>stretch</option><option>flex-start</option><option>flex-end</option><option>center</option><option>baseline</option></select>
+        </div>
+        <div class="control">
+          <label for="fw">flex-wrap</label>
+          <select id="fw"><option>nowrap</option><option>wrap</option><option>wrap-reverse</option></select>
+        </div>
+        <div class="control">
+          <label for="gap">gap: <span id="gap-val">8</span>px</label>
+          <input id="gap" type="range" min="0" max="40" value="8" />
+        </div>
+      </div>
+      <div class="row" style="margin-bottom:1rem">
+        <button class="btn btn-sm" id="add-box">+ Add box</button>
+        <button class="btn btn-sm btn-outline" id="remove-box">− Remove box</button>
+      </div>
+      <div class="flex-stage" id="flex-stage"></div>
+      <pre class="code" id="flex-css" style="margin-top:1rem"></pre>
+    </section>
+
+    <section class="panel">
+      <h3>📦 Box Model</h3>
+      <p class="muted">content → padding → border → margin. Move the sliders to see how the box grows.</p>
+      <div class="controls">
+        <div class="control"><label for="bm-margin">margin: <span id="v-margin">16</span>px</label><input id="bm-margin" type="range" min="0" max="40" value="16" /></div>
+        <div class="control"><label for="bm-border">border: <span id="v-border">4</span>px</label><input id="bm-border" type="range" min="0" max="20" value="4" /></div>
+        <div class="control"><label for="bm-padding">padding: <span id="v-padding">16</span>px</label><input id="bm-padding" type="range" min="0" max="40" value="16" /></div>
+        <div class="control"><label for="bm-width">width: <span id="v-width">120</span>px</label><input id="bm-width" type="range" min="40" max="220" value="120" /></div>
+      </div>
+      <div class="box-model"><div id="bm-demo"></div></div>
+      <p class="center muted" id="bm-total" style="margin-top:.75rem"></p>
+    </section>
+
+    <section class="section">
+      <h2>Test yourself</h2>
+      <div id="quiz"></div>
+    </section>
+  </main>
+
+  <script src="js/auth.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/unit-css.js"></script>
+</body>
+</html>

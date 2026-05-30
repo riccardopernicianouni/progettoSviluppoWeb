@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unit 5·6·7 · JavaScript — WebDev Academy</title>
+  <meta name="description" content="JavaScript basics: variables, types, operators, arrays, methods, loops and functions, with a live console and interactive visualizers." />
+  <meta name="keywords" content="JavaScript, variables, types, array, map, filter, reduce, loop, functions" />
+  <meta name="author" content="WebDev Academy" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>document.documentElement.setAttribute("data-theme", localStorage.getItem("wd_theme") || "light");</script>
+</head>
+<body>
+  <main class="container">
+    <section class="section fade-in">
+      <h1>JavaScript: the basics</h1>
+      <p class="lead">JavaScript makes pages <strong>interactive</strong>. Here you experiment with variables and types in a mini-console, explore array methods and visualize how loops run.</p>
+    </section>
+
+    <section class="panel">
+      <h3>🖥️ Mini-console</h3>
+      <p class="muted">Write a JS expression and press Enter: you'll see the result and its <span class="inline-code">typeof</span>.</p>
+      <div class="row">
+        <input id="js-input" type="text" value="2 ** 8 + Math.max(3, 7)" style="flex:1 1 320px;font-family:var(--mono)" />
+        <button class="btn btn-primary" id="js-run">Run</button>
+      </div>
+      <div class="console-out" id="js-out" style="margin-top:1rem"></div>
+    </section>
+
+    <section class="panel">
+      <h3>🔢 Array methods</h3>
+      <p class="muted">Starting array (comma-separated numbers):</p>
+      <input id="arr-input" type="text" value="5, 12, 8, 1, 20, 3" style="font-family:var(--mono);max-width:340px" />
+      <div class="row" id="arr-btns" style="margin:1rem 0"></div>
+      <pre class="code" id="arr-code"></pre>
+      <p><strong>Result:</strong> <span class="inline-code" id="arr-result">—</span></p>
+    </section>
+
+    <section class="panel">
+      <h3>🔁 Loop visualizer</h3>
+      <div class="controls">
+        <div class="control">
+          <label for="loop-type">Loop type</label>
+          <select id="loop-type"><option value="for">for</option><option value="while">while</option><option value="do">do-while</option></select>
+        </div>
+        <div class="control">
+          <label for="loop-n">Iterations: <span id="loop-n-val">5</span></label>
+          <input id="loop-n" type="range" min="1" max="10" value="5" />
+        </div>
+      </div>
+      <button class="btn btn-primary" id="loop-run">Run loop</button>
+      <pre class="code" id="loop-code" style="margin-top:1rem"></pre>
+      <div class="row" id="loop-out" style="margin-top:.5rem"></div>
+    </section>
+
+    <section class="section">
+      <h2>Test yourself</h2>
+      <div id="quiz"></div>
+    </section>
+  </main>
+
+  <script src="js/auth.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/unit-js.js"></script>
+</body>
+</html>

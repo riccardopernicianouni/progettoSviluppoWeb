@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unit 10 · Async & Fetch — WebDev Academy</title>
+  <meta name="description" content="Asynchronous JavaScript: sync vs async, async/await and the Fetch API. Load real data from a public API and handle errors." />
+  <meta name="keywords" content="async, await, fetch, API, promise, JSON, asynchronous, HTTP" />
+  <meta name="author" content="WebDev Academy" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>document.documentElement.setAttribute("data-theme", localStorage.getItem("wd_theme") || "light");</script>
+</head>
+<body>
+  <main class="container">
+    <section class="section fade-in">
+      <h1>Async JavaScript & Fetch API</h1>
+      <p class="lead">Asynchronous operations do not block execution. With <strong>fetch()</strong> you request data from a server and receive it as a <em>Promise</em>; with <strong>async/await</strong> the code stays readable.</p>
+    </section>
+
+    <section class="panel">
+      <h3>🌐 Live Fetch API</h3>
+      <p class="muted">Real data from <span class="inline-code">jsonplaceholder.typicode.com</span>. Open the console to see the log.</p>
+      <div class="controls">
+        <div class="control">
+          <label for="endpoint">Resource</label>
+          <select id="endpoint">
+            <option value="posts">posts</option>
+            <option value="users">users</option>
+            <option value="todos">todos</option>
+          </select>
+        </div>
+      </div>
+      <div class="row">
+        <button class="btn btn-primary" id="fetch-btn">Load data</button>
+        <button class="btn btn-outline" id="fetch-err">Simulate error</button>
+      </div>
+      <div id="fetch-out" class="grid" style="margin-top:1rem"></div>
+    </section>
+
+    <section class="panel">
+      <h3>⏱️ Sync vs Async</h3>
+      <p class="muted">In which order are the logs printed? Press "Run" to find out.</p>
+      <pre class="code">console.log("1 · synchronous");
+setTimeout(() =&gt; console.log("4 · setTimeout (macrotask)"), 0);
+Promise.resolve().then(() =&gt; console.log("3 · promise (microtask)"));
+console.log("2 · synchronous");</pre>
+      <button class="btn btn-primary" id="async-run">Run</button>
+      <div class="console-out" id="async-out" style="margin-top:1rem"></div>
+    </section>
+
+    <section class="section">
+      <h2>Test yourself</h2>
+      <div id="quiz"></div>
+    </section>
+  </main>
+
+  <script src="js/auth.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/unit-async.js"></script>
+</body>
+</html>
